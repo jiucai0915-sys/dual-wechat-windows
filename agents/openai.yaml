@@ -1,0 +1,4 @@
+interface:
+  display_name: "Windows 双开微信"
+  short_description: "在 Windows 上安全启动并验证两个隔离的微信实例"
+  default_prompt: "使用 $dual-wechat-windows 在我的 Windows 电脑上安全创建并验证第二个微信实例。"
